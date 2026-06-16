@@ -7,37 +7,37 @@
 ## Pages
 
 ### Home
-https://davidthebailguy-com-97ef0ea7.zappy5.app
+https://example.com
 Need 24 hour bail bonds near me? DavidTheBailGuy.Com brings over 40 years of trusted, around-the-clock service to your rescue. Call now—we never close and we never give up on your freedom.
 
 ### Services
-https://davidthebailguy-com-97ef0ea7.zappy5.app/services
+https://example.com/services
 From Whittier Police bail bonds to Norwalk Sheriff releases, our 24 7 availability means you get discount bail bonds without the wait. Explore services built on 40+ years of trust and action.
 
 ### About
-https://davidthebailguy-com-97ef0ea7.zappy5.app/about
+https://example.com/about
 Why do top attorneys endorse us? Discover the trust, experience, and relentless 24 7 availability behind DavidTheBailGuy.Com. Over 40 years of bail bonds in Pico Rivera and beyond—we never close.
 
 ### Blog
-https://davidthebailguy-com-97ef0ea7.zappy5.app/blog
+https://example.com/blog
 Dive into AI-powered legal guides covering everything from 24 hour bail bonds near me to navigating Norwalk Sheriff bail bonds. Get the edge you need, whenever you need it—we never close.
 
 ### Contact
-https://davidthebailguy-com-97ef0ea7.zappy5.app/contact
+https://example.com/contact
 One call triggers 40+ years of bail bond expertise. Whether it&#39;s Whittier Police bail bonds or emergency 24 hr bail bonds, our team is standing by. Contact DavidTheBailGuy.Com now—we never close.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://davidthebailguy-com-97ef0ea7.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://davidthebailguy-com-97ef0ea7.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://davidthebailguy-com-97ef0ea7.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -47,8 +47,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://davidthebailguy-com-97ef0ea7.zappy5.app/contact
-- Endpoint: https://davidthebailguy-com-97ef0ea7.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -78,6 +78,6 @@ Legal / Bail Bonds
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://davidthebailguy-com-97ef0ea7.zappy5.app/sitemap.xml
-- Robots: https://davidthebailguy-com-97ef0ea7.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://davidthebailguy-com-97ef0ea7.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
